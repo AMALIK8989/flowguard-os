@@ -1,0 +1,17 @@
+html,
+body,
+#root {
+  min-height: 100%;
+  margin: 0;
+}
+
+body {
+  background: var(--color-page-background, #f7faf9);
+}
+
+main {
+  min-height: 100vh;
+  box-sizing: border-box;
+  padding: var(--spacing-8, 32px);
+}
+
